@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Pull Request"
+  short_description: "Analyze git diff and generate high-quality PRs with gh"
+  default_prompt: "Use $create-pull-request to compare my branch to base and create a complete PR with title, body, and test plan."
